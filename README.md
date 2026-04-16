@@ -37,4 +37,4 @@ All endpoints return:
 
 ## Live URL
 
-http://your-server-ip (will be updated after deployment)
+http://54.226.2.27
